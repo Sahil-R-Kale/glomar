@@ -6,7 +6,7 @@ The integration of web search and retrieval mechanisms into Large Language Model
 <div align="center">
   <img width="500" alt="Web_Img1" src="https://github.com/user-attachments/assets/f4c5841d-b8aa-45f5-b3fa-e2bcb7c1e095" />
 </div>
-</br>
+<br />
 *End-to-end evaluation pipeline covering uncertainty assessment, query issuance, retrieval outcomes, and accuracy transitions.*
 
 ## Overview
